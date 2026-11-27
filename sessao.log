@@ -1,0 +1,46 @@
+09:42:07.193 Servidor à escuta em 0.0.0.0:6667
+09:42:07.195   ligar de outro dispositivo: 172.17.90.66 porta 6667
+09:42:46.384 #1 ligado de ('127.0.0.1', 34986)
+09:42:52.225 #1 >> NICK ana
+09:43:09.221 #1 >> USER ana 0 * :Ana Silva
+09:43:09.221 #1 << :irc.local 001 ana :Welcome to the RedesIRC IRC Network ana!ana@127.0.0.1
+09:43:09.221 #1 << :irc.local 002 ana :Your host is irc.local, running version pyirc-0.1
+09:43:09.221 #1 << :irc.local 003 ana :This server was created 2026-11-27 09:42:07
+09:43:09.221 #1 << :irc.local 004 ana irc.local pyirc-0.1 o mt
+09:43:09.221 #1 << :irc.local 005 ana CASEMAPPING=rfc1459 CHANTYPES=#& NICKLEN=30 CHANNELLEN=50 NETWORK=RedesIRC CHANMODES=,,,mt PREFIX=(ov)@+ :are supported by this server
+09:43:09.222 #1 << :irc.local 375 ana :- irc.local Message of the day -
+09:43:09.222 #1 << :irc.local 372 ana :- Servidor de testes (projeto de Redes)
+09:43:09.222 #1 << :irc.local 376 ana :End of /MOTD command.
+09:43:34.044 #1 >> JOIN #redes
+09:43:34.045 #1 << :ana!ana@127.0.0.1 JOIN #redes
+09:43:34.045 #1 << :irc.local 331 ana #redes :No topic is set
+09:43:34.045 #1 << :irc.local 353 ana = #redes :@ana
+09:43:34.045 #1 << :irc.local 366 ana #redes :End of /NAMES list.
+09:43:53.600 #1 >> PRIVMSG #redes :olá
+09:44:49.006 #1 >> PRIVMSG #redes :aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+09:45:49.066 #1 << PING irc.local
+09:46:49.127 #1 << ERROR :Closing Link: 127.0.0.1 (Ping timeout)
+09:46:49.127 #1 desligado
+09:50:41.891 #2 ligado de ('127.0.0.1', 53218)
+09:50:46.172 #2 >> NICK ana
+09:51:46.233 #2 << PING irc.local
+09:52:03.179 #2 >> USER ana 0 *USER ana 0 * :Ana Silva
+09:52:03.179 #2 << :irc.local 001 ana :Welcome to the RedesIRC IRC Network ana!ana@127.0.0.1
+09:52:03.180 #2 << :irc.local 002 ana :Your host is irc.local, running version pyirc-0.1
+09:52:03.180 #2 << :irc.local 003 ana :This server was created 2026-11-27 09:42:07
+09:52:03.180 #2 << :irc.local 004 ana irc.local pyirc-0.1 o mt
+09:52:03.180 #2 << :irc.local 005 ana CASEMAPPING=rfc1459 CHANTYPES=#& NICKLEN=30 CHANNELLEN=50 NETWORK=RedesIRC CHANMODES=,,,mt PREFIX=(ov)@+ :are supported by this server
+09:52:03.180 #2 << :irc.local 375 ana :- irc.local Message of the day -
+09:52:03.181 #2 << :irc.local 372 ana :- Servidor de testes (projeto de Redes)
+09:52:03.181 #2 << :irc.local 376 ana :End of /MOTD command.
+09:52:41.805 #2 >> PING ana
+09:52:41.805 #2 << :irc.local PONG irc.local :ana
+09:52:46.266 #2 >> PONG ana
+09:53:18.320 #2 >> JOIN #redes
+09:53:18.320 #2 << :ana!ana@127.0.0.1 JOIN #redes
+09:53:18.320 #2 << :irc.local 331 ana #redes :No topic is set
+09:53:18.321 #2 << :irc.local 353 ana = #redes :@ana
+09:53:18.321 #2 << :irc.local 366 ana #redes :End of /NAMES list.
+09:54:18.382 #2 << PING irc.local
+09:55:18.443 #2 << ERROR :Closing Link: 127.0.0.1 (Ping timeout)
+09:55:18.444 #2 desligado
